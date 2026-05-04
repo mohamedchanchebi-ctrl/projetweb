@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Quantum Pro Headphones",
+    "price": 299.99,
+    "description": "Premium wireless headphones with active noise cancellation, 40mm titanium drivers, and 30-hour battery life. Experience studio-quality sound wherever you go with our most advanced audio technology.",
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "rating": 4.8,
+    "reviews": 234
+  },
+  {
+    "id": 2,
+    "name": "Nebula Smartwatch Ultra",
+    "price": 449.99,
+    "description": "Next-generation smartwatch with holographic display, health monitoring suite, GPS navigation, and 7-day battery life. Crafted from aerospace-grade titanium with sapphire crystal glass.",
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    "rating": 4.9,
+    "reviews": 187
+  },
+  {
+    "id": 3,
+    "name": "Aurora Wireless Speaker",
+    "price": 199.99,
+    "description": "360-degree immersive sound speaker with ambient LED lighting that syncs to your music. Waterproof design with 20-hour playtime and multi-room connectivity.",
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&q=80",
+    "rating": 4.7,
+    "reviews": 312
+  },
+  {
+    "id": 4,
+    "name": "Velvet Shadow Jacket",
+    "price": 189.99,
+    "description": "Luxurious slim-fit jacket crafted from Italian velvet with satin lining. Features a modern silhouette with hidden pockets and magnetic closures for a clean aesthetic.",
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "rating": 4.6,
+    "reviews": 156
+  },
+  {
+    "id": 5,
+    "name": "Obsidian Runner Sneakers",
+    "price": 159.99,
+    "description": "Ultra-lightweight performance sneakers with responsive foam cushioning and breathable knit upper. The reflective obsidian finish makes these perfect for day-to-night styling.",
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+    "rating": 4.5,
+    "reviews": 289
+  },
+  {
+    "id": 6,
+    "name": "Midnight Luxe Hoodie",
+    "price": 119.99,
+    "description": "Premium heavyweight hoodie made from organic cotton blend with brushed fleece interior. Features a minimalist design with tonal embroidery and oversized fit.",
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "rating": 4.7,
+    "reviews": 198
+  },
+  {
+    "id": 7,
+    "name": "Chronos Titanium Watch",
+    "price": 599.99,
+    "description": "Precision Swiss-movement watch with a brushed titanium case, sapphire crystal, and genuine leather strap. Water-resistant to 200m with luminous hands and markers.",
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=800&q=80",
+    "rating": 4.9,
+    "reviews": 142
+  },
+  {
+    "id": 8,
+    "name": "Eclipse Leather Wallet",
+    "price": 89.99,
+    "description": "Handcrafted from full-grain Italian leather with RFID-blocking technology. Slim profile design with 8 card slots, 2 bill compartments, and a hidden coin pocket.",
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=800&q=80",
+    "rating": 4.6,
+    "reviews": 267
+  },
+  {
+    "id": 9,
+    "name": "Prism Sunglasses",
+    "price": 249.99,
+    "description": "Polarized sunglasses with gradient tinted lenses and a lightweight acetate frame. UV400 protection with anti-scratch and hydrophobic coating for crystal-clear vision.",
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=80",
+    "rating": 4.4,
+    "reviews": 178
+  },
+  {
+    "id": 10,
+    "name": "Aura Scented Candle Set",
+    "price": 79.99,
+    "description": "Set of 3 hand-poured soy wax candles in artisan ceramic vessels. Features luxurious scents: Midnight Amber, Velvet Rose, and Smoky Oud. 60-hour burn time each.",
+    "category": "Home & Living",
+    "image": "https://images.unsplash.com/photo-1602928321679-560bb453f190?w=800&q=80",
+    "rating": 4.8,
+    "reviews": 321
+  },
+  {
+    "id": 11,
+    "name": "Zenith Desk Lamp",
+    "price": 149.99,
+    "description": "Architecturally designed LED desk lamp with adjustable color temperature and brightness. Features a wireless charging base, USB-C port, and minimalist matte black finish.",
+    "category": "Home & Living",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
+    "rating": 4.7,
+    "reviews": 203
+  },
+  {
+    "id": 12,
+    "name": "Nova Throw Blanket",
+    "price": 99.99,
+    "description": "Ultra-soft merino wool blend throw blanket with a geometric pattern. Generously sized at 60x80 inches, perfect for adding texture and warmth to any living space.",
+    "category": "Home & Living",
+    "image": "https://images.unsplash.com/photo-1580556272379-cb1f76b05971?w=800&q=80",
+    "rating": 4.5,
+    "reviews": 245
+  }
+]

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product | LUXE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+    </div>
+
+    <header>
+        <a href="/" class="logo">LUXE.</a>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/shop">Shop</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="/cart" class="cart-icon">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cartBadge" class="cart-badge" style="display:none">0</span>
+            </a>
+            <a href="/auth" id="authLink"><i class="fas fa-user"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <div id="productContainer" class="product-detail-container">
+            <!-- Content injected by JS -->
+            <div style="text-align: center; width: 100%;">Loading product...</div>
+        </div>
+    </main>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/product.js"></script>
+</body>
+</html>
